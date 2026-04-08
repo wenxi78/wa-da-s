@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solve Quadratic Equation</title>
+</head>
+<body>
+    <script>
+        // 1. 三次调用prompt获取a、b、c
+        let aStr = prompt("请输入二次项系数 a (a>0):");
+        let bStr = prompt("请输入一次项系数 b:");
+        let cStr = prompt("请输入常数项 c:");
+
+        // 2. 用parseFloat转为数字
+        let a = parseFloat(aStr);
+        let b = parseFloat(bStr);
+        let c = parseFloat(cStr);
+
+        // 3. 计算判别式delta（题目假设delta≥0且a>0）
+        let delta = b * b - 4 * a * c;
+
+        // 4. 计算两个根
+        let x1 = (-b + Math.sqrt(delta)) / (2 * a);
+        let x2 = (-b - Math.sqrt(delta)) / (2 * a);
+
+        // 5. 用alert展示结果
+        alert(`方程的两个根为：x1 = ${x1}, x2 = ${x2}`);
+
+        // 6. 用console.log展示相同结果
+        console.log(`方程的两个根为：x1 = ${x1}, x2 = ${x2}`);
+    </script>
+</body>
+</html>
